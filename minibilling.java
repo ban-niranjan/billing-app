@@ -10,7 +10,7 @@ public class minibilling {
 
     private static final String URL = "jdbc:postgresql://localhost:5432/billing_db";
     private static final String USER = "postgres";
-    private static final String PASSWORD = "Bandi123"; 
+    private static final String PASSWORD = "";
 
     private static final Scanner scanner = new Scanner(System.in);
     private static final Map<String, String> queries = new HashMap<>();
